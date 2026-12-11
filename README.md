@@ -1,6 +1,6 @@
 ### Hi, I'm Roman 👋
 
-Business student at IÉSEG in Paris and co-founder of **LiveCount**. Born in Chad, I live in Paris. I like to make different worlds talk to each other: business, nightlife, music, art and code.
+Business student at IÉSEG in Paris and co-founder of **LiveCount**. Born and live in Paris. I like to make different worlds talk to each other: business, nightlife, music, art and code.
 
 I build the tools I need, with AI as a pair programmer: I design the product, the feel and the details, and I ship it.
 
